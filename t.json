@@ -2,7 +2,7 @@
   "sites": [
     {
       "key": "jinpai",
-      "name": "🥇金牌影视 a70",
+      "name": "🥇金牌影视 a71",
       "type": 3,
       "api": "csp_JinPaiF",
       "ext": "https://www.scjtsw.cn",
@@ -81,7 +81,7 @@
   "flags": [
     "ijk"
   ],
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/t/main/j70.jar",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/t/main/j71.jar",
   "spiderTimeout": 10,
   "player": {
     "ijk": {
