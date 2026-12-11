@@ -2,7 +2,7 @@
  "sites": [
   {
    "key": "jp539",
-   "name": "🧪 539影视 a98",
+   "name": "🧪 539影视 a99",
    "type": 3,
    "api": "csp_Jp39Site",
    "ext": "https://www.539539.xyz",
@@ -81,7 +81,7 @@
  "flags": [
   "ijk"
  ],
- "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/t/main/v2/a98.jar",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/t/main/v2/a99.jar",
  "spiderTimeout": 10,
  "player": {
   "ijk": {
