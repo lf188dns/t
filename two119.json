@@ -1,0 +1,86 @@
+{
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/t/main/v2/j121.jar",
+ "sites": [
+  {
+   "key": "jp539",
+   "name": "🧪 539影视 a119",
+   "type": 3,
+   "api": "csp_Jp39Site",
+   "ext": "https://www.539539.xyz",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 15
+  },
+  {
+   "key": "jinpai",
+   "name": "🥇金牌影视",
+   "type": 3,
+   "api": "csp_JinPaiF",
+   "ext": "https://www.scjtsw.cn",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "timeout": 15
+  }
+ ],
+ "lives": [
+  {
+   "name": "综合直播",
+   "type": 0,
+   "url": "http://193.123.86.190:14888/TV/iptv.php",
+   "ua": "bingcha/1.1 (mianfeifenxiang)",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "Guovin",
+   "type": 0,
+   "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "咪咕1",
+   "type": 0,
+   "url": "http://www.52top.com.cn:678/downloads/migu.txt",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "央卫港",
+   "type": 0,
+   "url": "shturl.cc/FuNtp4rBQkBvWRoXuchy2ygWrILHX1gtHFVbB4Ir0yTZdVpuS4Tb",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "咕噜直播",
+   "type": 0,
+   "url": "https://dl.kstore.dev/download/14851/gulu_live.m3u",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "裤佬直播",
+   "type": 0,
+   "url": "https://iptv.445569.xyz/live.m3u",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "体育和地区直播",
+   "type": 0,
+   "url": "shturl.cc/MirdLeWQHi64XNhKwyPLz4DHRDsGZmdiqg7KiE",
+   "timeout": 5,
+   "playerType": 1
+  },
+  {
+   "name": "祥总直播",
+   "type": 0,
+   "url": "http://xiang.hyperphp.com/migu.txt",
+   "timeout": 5,
+   "playerType": 1
+  }
+ ]
+}
