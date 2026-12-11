@@ -1,0 +1,27 @@
+{
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/t/main/v2/a73.jar",
+  "sites": [
+    {
+      "key": "jinpai_m",
+      "name": "🥇金牌影视·多源 a73",
+      "type": 3,
+      "api": "csp_JinPaiF",
+      "ext": "https://www.scjtsw.cn",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 20
+    },
+    {
+      "key": "jinpai_s",
+      "name": "🥇金牌影视·单条 a73",
+      "type": 3,
+      "api": "csp_JinPaiG",
+      "ext": "https://www.scjtsw.cn",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 20
+    }
+  ]
+}
